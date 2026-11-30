@@ -4,6 +4,7 @@
 import os
 import pygame
 
+
 # === SETUP ===
 # Make Python look for files (images, sounds, music) in the SAME folder as this .py file.
 # Without this line, you can get "FileNotFoundError: No file 'cookie.png' found"
@@ -17,7 +18,7 @@ font = pygame.font.Font(None, 48)                  # Default font, size 48, used
 clock = pygame.time.Clock()                        # Controls how fast the game loop runs
 
 # Load the two images the game needs.
-click_img = pygame.image.load("cookie.png")
+click_img = pygame.image.load("pete.png")
 logo_img = pygame.image.load("Store.png")
 
 # A "rect" is a rectangle that holds the position and size of an image.
